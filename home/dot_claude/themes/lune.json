@@ -1,0 +1,12 @@
+{
+  "base": "dark-ansi",
+  "overrides": {
+    "claude": "ansi:red",
+    "success": "ansi:green",
+    "error": "ansi:red",
+    "warning": "ansi:yellow",
+    "permission": "ansi:blue",
+    "suggestion": "ansi:blue",
+    "planMode": "ansi:cyan"
+  }
+}

@@ -1,0 +1,19 @@
+onboarding = false
+
+[keys]
+prefix = "backtick"
+
+previous_tab = "prefix+,"
+next_tab = "prefix+."
+
+split_vertical = "prefix+v"
+split_horizontal = "prefix+x"
+
+close_pane = "prefix+q"
+
+detach = "prefix+d"
+
+[ui]
+pane_borders = "always"
+
+tab_bar_position = "bottom"

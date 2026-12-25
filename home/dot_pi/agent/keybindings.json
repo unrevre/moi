@@ -1,0 +1,14 @@
+{
+  "$schema": "https://pi.dev/schemas/keybindings.schema.json",
+  "tui.select.up": ["up", "k"],
+  "tui.select.down": ["down", "j"],
+  "tui.altScreen.pageUp": ["pageUp", "ctrl+b"],
+  "tui.altScreen.pageDown": ["pageDown", "ctrl+f"],
+  "tui.altScreen.lineUp": "alt+e",
+  "tui.altScreen.lineDown": "alt+y",
+  "tui.altScreen.search": "ctrl+/",
+  "tui.editor.deleteWordForward": "alt+d",
+  "tui.editor.deleteWordBackward": "alt+w",
+  "tui.editor.cursorWordLeft": "alt+b",
+  "tui.editor.cursorWordRight": "alt+f"
+}

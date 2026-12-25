@@ -1,0 +1,20 @@
+{
+  "defaultProvider": "xinzhu",
+  "defaultModel": "glm-5.3",
+  "enabledModels": [
+    "xinzhu/*",
+    "minimax/*",
+    "lighting/*",
+    "zgca/*",
+    "openai-codex/*"
+  ],
+  "packages": [
+    "npm:@narumitw/pi-usage",
+    "npm:cc-safety-net"
+  ],
+  "lastChangelogVersion": "1.10.0",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.71.3"
+  },
+  "theme": "lune"
+}
